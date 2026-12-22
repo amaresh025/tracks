@@ -1,4 +1,7 @@
 print("Hello,i am amar")
 
-print("and who are you")
+print("tohh kaise hain aap sabhi ")
 
+name = "amaresh"
+roll_no = 100
+cls = "BCA"
