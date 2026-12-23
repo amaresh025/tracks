@@ -1,7 +1,18 @@
-print("Hello,i am amar")
+class Student:
+    def __init__(self, name, cls, roll_no):
+        self.name = name
+        self.cls = cls
+        self.roll_no = roll_no
 
-print("tohh kaise hain aap sabhi ")
+    def student(self):
+        return {
+            "name": self.name,
+            "class": self.cls,
+            "roll_no": self.roll_no
+        }
 
-name = "amaresh"
-roll_no = 100
-cls = "BCA"
+
+
+
+student_1 = Student("name","BCA", 100)
+print(student_1.student())
